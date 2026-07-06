@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+*.egg-info/
+backend/app/rag/faiss_index/
+
+# Node
+node_modules/
+frontend/build/
+.env.local
+
+# OS
+.DS_Store

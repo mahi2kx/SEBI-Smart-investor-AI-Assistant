@@ -1,0 +1,51 @@
+SEBI INVESTOR AWARENESS - CORE PRINCIPLES (Reference Knowledge Base)
+
+1. KYC Requirement
+Every investor must complete a one-time KYC (Know Your Customer) process through a
+SEBI-registered intermediary (broker, mutual fund, or KRA - KYC Registration Agency)
+before investing in any security. PAN, address proof, and in-person or video verification
+are mandatory.
+
+2. Risk Profiling
+SEBI mandates that intermediaries assess an investor's risk appetite (conservative,
+moderate, aggressive) before recommending products. Equity and derivatives carry higher
+volatility than debt instruments or government bonds.
+
+3. Mutual Fund Categorization
+SEBI classifies mutual funds into defined categories (Large Cap, Mid Cap, Small Cap,
+Flexi Cap, Debt - Short/Medium/Long Duration, Hybrid, Solution Oriented, Index Funds).
+Each fund house can offer only one scheme per category to avoid duplication and investor
+confusion.
+
+4. Prohibition of Insider Trading
+Trading on unpublished price-sensitive information (UPSI) is strictly prohibited under
+the SEBI (Prohibition of Insider Trading) Regulations, 2015. Investors should never
+act on non-public tips from company insiders.
+
+5. Grievance Redressal - SCORES
+SEBI Complaints Redress System (SCORES) is the official online platform where retail
+investors can file complaints against listed companies, brokers, or intermediaries.
+Complaints are expected to be resolved within a defined timeline by the entity concerned.
+
+6. Advisory vs Execution Separation
+SEBI-registered Investment Advisers (RIA) must operate independently of execution
+services in certain structures to avoid conflicts of interest. Always verify an
+adviser's registration number on the SEBI website before taking paid advice.
+
+7. Systematic Investment Plans (SIPs)
+SIPs allow rupee-cost averaging by investing a fixed amount at regular intervals,
+reducing the impact of market timing and volatility for retail investors.
+
+8. Prohibited Practices
+Guaranteed return schemes, unregistered portfolio management, and pump-and-dump
+schemes on social media are red flags. SEBI has repeatedly warned investors against
+unregistered "finfluencers" promising assured returns.
+
+9. Disclosure Norms
+Listed companies must disclose material events (mergers, litigation, resignation of
+key personnel, credit rating changes) within specified timelines under the SEBI
+(Listing Obligations and Disclosure Requirements) Regulations, 2015.
+
+10. Nomination and Demat Safety
+Investors are encouraged to add nominees to demat and mutual fund folios, and enable
+two-factor authentication for trading accounts to prevent unauthorized access.
